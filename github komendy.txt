@@ -1,0 +1,33 @@
+git init 
+git config user.name "karameler"
+git config user.email "thebiggestbibarelyet@gmail.com"
+git add .
+git commit -m "kosci"
+
+
+karameler
+trudne
+git branch -M main
+git remote add origin 
+git push -u origin main
+
+https://github.com/karameler/kotek-kciuk.git
+
+
+git add .
+git commit -m "kosci" // nazwa co dodałeś czy tam update'a
+git push
+
+
+
+git add .
+git commit -m "kosci"
+git push
+
+
+git add .
+git commit -m "lista kategorii generowana statycznie"
+
+https://cke.gov.pl/images/_EGZAMIN_ZAWODOWY/Formula_2019/Informatory/technik_programista.pdf
+
+https://github.com/Technikum-TEB-Edukacja-we-Wroclawiu/INF.04-rozwiazania/blob/main/_arkusze/2024-06/inf_04_2024_06_01_SG.pdf
